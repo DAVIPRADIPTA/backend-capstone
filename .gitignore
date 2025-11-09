@@ -1,0 +1,35 @@
+# ========== PYTHON BUILD ==========
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ========== VIRTUAL ENVIRONMENT ==========
+venv/
+env/
+
+# ========== DATABASE & CONFIG ==========
+.env
+*.db
+*.sqlite3
+
+
+
+# Tapi kalau kamu ingin tetap menyimpan config.json, hilangkan tanda * di atas
+
+# ========== DATASET ==========
+dataset/
+data/
+uploads/
+
+# ========== SYSTEM FILES ==========
+.DS_Store
+Thumbs.db
+
+# ========== LOGS ==========
+*.log
+
+# ========== IDE / TEXT EDITOR ==========
+.vscode/
+.idea/
+*.code-workspace
